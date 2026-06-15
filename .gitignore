@@ -1,0 +1,40 @@
+# Virtual environment
+.venv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environment and credentials
+.env
+.env.*
+*.env
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+
+# Database files
+*.sqlite3
+*.db
+
+# Pytest
+.cache/
+
+# Migrations
+migrations/__pycache__/
+
+# macOS
+.DS_Store
